@@ -1,0 +1,23 @@
+# Dependências
+node_modules
+
+# Build
+dist
+
+# Variáveis de ambiente e dados locais
+.env
+.env.*
+!.env.example
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Logs
+*.log
+*.local
