@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Tema: cada variável aqui vira classes do Tailwind
+   (text-primary, bg-background, font-display...) */
+@theme {
+  --color-background: oklch(0.985 0.012 30);
+  --color-foreground: oklch(0.24 0.04 15);
+  --color-card: oklch(1 0 0);
+  --color-primary: oklch(0.62 0.16 18);
+  --color-primary-foreground: oklch(0.99 0.01 30);
+  --color-secondary: oklch(0.94 0.03 30);
+  --color-muted-foreground: oklch(0.5 0.04 20);
+  --color-accent: oklch(0.88 0.08 35);
+  --color-destructive: oklch(0.55 0.22 27);
+  --color-border: oklch(0.9 0.025 28);
+
+  --font-display: "Fraunces Variable", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    min-height: 100vh;
+    background-color: var(--color-background);
+    background-image:
+      radial-gradient(ellipse at top, oklch(0.95 0.05 25 / 0.6), transparent 60%),
+      radial-gradient(ellipse at bottom, oklch(0.93 0.05 40 / 0.4), transparent 70%);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+}
