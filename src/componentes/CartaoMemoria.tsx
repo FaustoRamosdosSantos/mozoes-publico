@@ -3,11 +3,12 @@ import { formatarData } from "../utils/datas.ts";
 
 type CartaoMemoriaProps = {
   memoria: Memoria;
+  onAbrir: () => void;
 };
 
-const CartaoMemoria = ({ memoria }: CartaoMemoriaProps) => {
+const CartaoMemoria = ({ memoria, onAbrir }: CartaoMemoriaProps) => {
   return (
-    <article className="flex gap-3 rounded-2xl border border-border bg-card p-3 text-left shadow-sm">
+    <article className="relative flex gap-3 rounded-2xl border border-border bg-card p-3 text-left shadow-sm">
       {memoria.fotos.length > 0 && (
         <img
           src={memoria.fotos[0]}
@@ -27,6 +28,12 @@ const CartaoMemoria = ({ memoria }: CartaoMemoriaProps) => {
           {memoria.texto}
         </p>
       </div>
+      <button
+        type="button"
+        onClick={onAbrir}
+        aria-label={`Abrir memória: ${memoria.titulo}`}
+        className="absolute inset-0 cursor-pointer rounded-2xl"
+      />
     </article>
   );
 };
