@@ -3,7 +3,7 @@ const Topo = () => {
     <header className="flex flex-col items-center py-4">
       <img
         src="/icon-512.png"
-        alt="Icone do Aplicativo Mozões"
+        alt="Ícone do Aplicativo Mozões"
         className="mb-4 h-32 w-32 rounded-full object-cover ring-4 ring-background shadow-xl shadow-primary/30"
       />
       <h1 className="font-display text-7xl tracking-tight">
