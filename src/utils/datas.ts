@@ -5,3 +5,12 @@ export const formatarData = (data: string) =>
     month: "short",
     year: "numeric",
   });
+
+// Data de hoje no horário local, no formato "AAAA-MM-DD"
+export const dataDeHoje = () => {
+  const hoje = new Date();
+  const ano = hoje.getFullYear();
+  const mes = String(hoje.getMonth() + 1).padStart(2, "0");
+  const dia = String(hoje.getDate()).padStart(2, "0");
+  return `${ano}-${mes}-${dia}`;
+};
